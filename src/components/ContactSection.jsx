@@ -28,7 +28,7 @@ export default function ContactSection() {
                 <div>
                   <h4 className="text-white font-bold text-lg mb-1">Teléfono / WhatsApp</h4>
                   <a href="https://wa.me/59891785015" target="_blank" rel="noreferrer" className="text-neutral-400 font-medium hover:text-white transition-colors">
-                    +598 092 722 226
+                    +598 091 785 015
                   </a>
                 </div>
               </div>
