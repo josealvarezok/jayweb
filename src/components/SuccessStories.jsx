@@ -4,15 +4,15 @@ import { Star, Quote } from 'lucide-react';
 export default function SuccessStories() {
   const stories = [
     {
-      name: "Andrés M.",
-      role: "CEO, E-Commerce Deportivo",
+      name: "Benjamin K.",
+      role: "CEO - E-Commerce",
       result: "+45% en ROAS",
       quote: "Traíamos la idea de escalar pero sin la data. Ellos armaron toda la infraestructura, y hoy en día nuestras ventas corren en piloto automático. El nivel de control que tenemos ahora no tiene precio.",
     },
     {
       name: "Valeria S.",
       role: "Directora, Clínica Estética",
-      result: "-20hs operativas semanales",
+      result: "-20 hs operativas semanales",
       quote: "Nos saturábamos agendando citas. Jay implementó un agente IA que califica y agenda pacientes 24/7. Literalmente me devolvieron mi tiempo y aumentaron nuestra facturación.",
     },
     {

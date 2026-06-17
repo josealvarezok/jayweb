@@ -3,7 +3,7 @@ import React from 'react';
 export default function FloatingWhatsApp() {
   return (
     <a
-      href="https://wa.me/59892722226"
+      href="https://wa.me/59891785015"
       target="_blank"
       rel="noreferrer"
       className="fixed bottom-6 right-6 md:bottom-10 md:right-10 z-50 bg-[#25d366] text-white p-4 rounded-full shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:scale-110 hover:shadow-[0_8px_30px_rgba(37,211,102,0.6)] transition-all duration-300 group flex items-center justify-center animate-bounce"
