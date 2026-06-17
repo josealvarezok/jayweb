@@ -66,9 +66,6 @@ export default function ContactSection() {
                   <a href="https://instagram.com/jaymarketingdigital" target="_blank" rel="noreferrer" className="bg-white/5 p-4 rounded-full text-white hover:bg-[#ff5e13] hover:text-white transition-all duration-300">
                     <Instagram size={24} />
                   </a>
-                  <a href="https://linkedin.com/in/josealvarezzok" target="_blank" rel="noreferrer" className="bg-white/5 p-4 rounded-full text-white hover:bg-[#ff5e13] hover:text-white transition-all duration-300">
-                    <Linkedin size={24} />
-                  </a>
                 </div>
               </div>
             </div>
